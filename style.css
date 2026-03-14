@@ -1,0 +1,13 @@
+table{
+    width: 100%;
+}
+th{
+    background:seagreen;
+
+}
+td{
+    background: rgb(119, 176, 119);
+    text-align: right;
+    
+}
+
